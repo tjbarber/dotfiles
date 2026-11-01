@@ -10,6 +10,7 @@
 	./gtk.nix
 	./dunst.nix
 	./gammastep.nix
+	./sway.nix
   ];
 
   # Home Manager needs a bit of information about you and the
@@ -20,7 +21,6 @@
   home.packages = [
 	pkgs.fzf
 	pkgs.ripgrep
-	pkgs.neovim
 	pkgs.flyctl
   ];
 
