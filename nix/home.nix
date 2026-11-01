@@ -2,15 +2,16 @@
 
 {
   imports = [
-    ./zsh.nix
-    ./tmux.nix
-    ./mise.nix
+	./dunst.nix
 	./fonts.nix
+	./gammastep.nix
 	./ghostty.nix
 	./gtk.nix
-	./dunst.nix
-	./gammastep.nix
+	./neovim.nix
 	./sway.nix
+    ./mise.nix
+    ./tmux.nix
+    ./zsh.nix
   ];
 
   # Home Manager needs a bit of information about you and the
