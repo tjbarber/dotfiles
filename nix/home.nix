@@ -4,6 +4,7 @@
   imports = [
 	./dunst.nix
 	./fonts.nix
+	./foot.nix
 	./gammastep.nix
 	./ghostty.nix
 	./gtk.nix
