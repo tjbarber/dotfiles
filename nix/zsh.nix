@@ -28,10 +28,11 @@
 		initContent = ''
 			path+=(
 				"$HOME/.cargo/bin"
-				"$HOME/.local/bin"
 				"$HOME/.config/composer/vendor/bin"
-				"$HOME/go/bin"
+				"$HOME/.local/bin"
+				"$HOME/.local/odin"
 				"$HOME/.luarocks/bin"
+				"$HOME/go/bin"
 			)
 
 			bindkey -s '^F' "tmux-sessionizer\n"
